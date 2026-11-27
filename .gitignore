@@ -1,0 +1,104 @@
+
+# ==========================================
+# PYTHON VIRTUAL ENVIRONMENTS
+# ==========================================
+
+.venv/
+venv/
+env/
+ENV/
+.venv-*/
+
+# ==========================================
+# PYTHON CACHE / COMPILED FILES
+# ==========================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ==========================================
+# PACKAGE / BUILD OUTPUT
+# ==========================================
+
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+
+# ==========================================
+# TESTING / COVERAGE
+# ==========================================
+
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# ==========================================
+# NOTEBOOKS
+# ==========================================
+
+.ipynb_checkpoints/
+
+# ==========================================
+# ENVIRONMENT VARIABLES / SECRETS
+# ==========================================
+
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# EDITORS / IDEs
+# ==========================================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==========================================
+# WINDOWS / OPERATING SYSTEM
+# ==========================================
+
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ==========================================
+# LOGS
+# ==========================================
+
+*.log
+
+# ==========================================
+# GENERATED DATA / MODEL OUTPUTS
+# ==========================================
+
+# Uncomment these if your project generates them:
+# data/
+# outputs/
+# checkpoints/
+# models/
+
+# Video files
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.flv
+*.wmv
+*.m4v
+
+# Specific large sample files
+sample.mp4
+
+# Generated media and recordings
+recordings/
+videos/
+media/

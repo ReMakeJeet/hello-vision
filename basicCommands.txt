@@ -1,0 +1,5 @@
+All Commands:
+For ffmpeg: ffmpeg -re -stream_loop -1 -i sample.mp4 -c copy -f rtsp rtsp://localhost:8554/test
+For mediamtx: PS C:\Tools> .\mediamtx.exe
+For freezing to get dependencies: python -m pip freeze > requirements.txt
+For venv: python -m venv .venv
