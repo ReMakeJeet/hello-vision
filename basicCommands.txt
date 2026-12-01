@@ -1,5 +1,18 @@
 All Commands:
 For ffmpeg: ffmpeg -re -stream_loop -1 -i sample.mp4 -c copy -f rtsp rtsp://localhost:8554/test
+			PS C:\Windows\System32> ffmpeg -list_devices true -f dshow -i dummy
 For mediamtx: PS C:\Tools> .\mediamtx.exe
-For freezing to get dependencies: python -m pip freeze > requirements.txt
+For freezing to get dependencies with exact version used: python -m pip freeze > requirements.txt
 For venv: python -m venv .venv
+For git commit rewoke: git rm --cached -- sample.mp4
+Verify befor push to git: git show --stat --oneline HEAD
+
+For yolo ai model: 
+# 1. Download the nano model (it will save as yolo11n.pt)
+yolo predict model=yolo11n.pt source='https://ultralytics.com/images/bus.jpg'
+
+# 2. Export it to OpenVINO format (this creates a folder called yolo11n_openvino_model)
+yolo export model=yolo11n.pt format=openvino
+
+# tell yolo to use gpu instead of cpu for predition.
+yolo predict model=yolo11n_openvino_model/ source='bus.jpg' device=intel:gpu

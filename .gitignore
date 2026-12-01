@@ -102,3 +102,49 @@ sample.mp4
 recordings/
 videos/
 media/
+
+
+# ==========================================
+# DATASETS / GENERATED DATA
+# ==========================================
+
+# Uncomment if these directories contain large datasets:
+# datasets/
+# dataset/
+# data/raw/
+# data/processed/
+
+# ==========================================
+# COMPUTER VISION GENERATED OUTPUTS
+# ==========================================
+
+predictions/
+inference_results/
+runs/
+
+# ==========================================
+# MACHINE LEARNING MODEL WEIGHTS
+# ==========================================
+
+*.pt
+*.pth
+*.onnx
+*.h5
+*.hdf5
+*.keras
+*.pb
+*.tflite
+*.safetensors
+*.engine
+*.torchscript
+
+# ==========================================
+# MODEL CHECKPOINTS / TRAINING OUTPUTS
+# ==========================================
+
+checkpoints/
+runs/
+wandb/
+mlruns/
+lightning_logs/
+tensorboard/
