@@ -16,3 +16,7 @@ yolo export model=yolo11n.pt format=openvino
 
 # tell yolo to use gpu instead of cpu for predition.
 yolo predict model=yolo11n_openvino_model/ source='bus.jpg' device=intel:gpu
+
+# Day 3:
+pip install fastapi uvicorn
+uvicorn app:app --reload --port 8001
